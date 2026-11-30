@@ -1,0 +1,24 @@
+{
+  "paperId": "vlfm",
+  "status": "全量评测已校验",
+  "date": "2026-11-30",
+  "attribution": "PAI DSW／DLC 实测，非论文作者正式结果；不声明复现论文数值",
+  "summary": "已完成 HM3D ObjectNav 官方验证集 2,000 条任务，结果已校验。",
+  "runs": [
+    {
+      "id": "vlfm-hm3d-objectnav-20261130",
+      "benchmark": "HM3D ObjectNav",
+      "scope": "ObjectNav HM3D v1 · val · 20 scenes",
+      "episodeCount": 2000,
+      "status": "已完成 · 校验 PASS",
+      "date": "2026-11-30",
+      "metrics": {
+        "success": 0.5235,
+        "spl": 0.30251235870244764
+      },
+      "limitations": [
+        "采用 VLFM 原生 ObjectNav 评分：到目标视点的导航距离 <0.1 米，并执行 STOP。"
+      ]
+    }
+  ]
+}
