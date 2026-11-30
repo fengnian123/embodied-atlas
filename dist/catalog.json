@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checked": "2026-11-08",
+  "checked": "2026-11-30",
   "audit": {
-    "total": 200,
+    "total": 201,
     "fulltext": 189,
-    "metadata": 10,
+    "metadata": 11,
     "unresolved": 1,
     "numericEvidence": 164
   },
@@ -49266,6 +49266,150 @@
       "verificationLevel": "fulltext",
       "reproduction": {
         "status": "未复现"
+      }
+    },
+    {
+      "id": "vlfm",
+      "title": "VLFM: Vision-Language Frontier Maps for Zero-Shot Semantic Navigation",
+      "short": "VLFM",
+      "aliases": [
+        "Vision-Language Frontier Maps"
+      ],
+      "authors": [
+        "Naoki Yokoyama",
+        "Sehoon Ha",
+        "Dhruv Batra",
+        "Jiuguang Wang",
+        "Bernadette Bucher"
+      ],
+      "institutions": [],
+      "firstPublished": "2023-12-06",
+      "updated": "2023-12-06",
+      "publicationYear": 2024,
+      "year": 2023,
+      "venue": "ICRA",
+      "publicationStatus": "ICRA 2024",
+      "tags": {
+        "direction": [
+          "导航"
+        ],
+        "task": [
+          "ObjectNav"
+        ],
+        "paradigm": [
+          "VLM"
+        ],
+        "system": [
+          "模块化系统"
+        ],
+        "contribution": [
+          "方法"
+        ],
+        "problem": [
+          "规划",
+          "泛化"
+        ],
+        "environment": [
+          "仿真",
+          "真实世界",
+          "室内",
+          "四足机器人"
+        ],
+        "training": [
+          "仅推理使用"
+        ]
+      },
+      "summary": "从深度画面建立占据地图，用视觉语言模型生成目标相关的价值地图，引导机器人选择探索前沿并寻找目标物体。",
+      "method": {
+        "explanation": "深度观测用于确定可通行空间与探索前沿；RGB 与目标类别通过预训练视觉语言模型形成价值地图，据此选择优先探索的前沿。",
+        "input": "RGB-D 观测、目标物体类别",
+        "output": "导航动作",
+        "flow": [
+          "更新占据地图与探索前沿",
+          "生成目标相关价值地图",
+          "选择前沿并执行导航"
+        ]
+      },
+      "training": null,
+      "evaluation": [],
+      "limitations": {
+        "author": [],
+        "analysis": []
+      },
+      "resources": {
+        "paper": {
+          "url": "https://arxiv.org/abs/2312.03275",
+          "status": "arXiv 原文"
+        },
+        "code": {
+          "url": "https://github.com/rai-opensource/vlfm",
+          "status": "官方代码"
+        },
+        "project": {
+          "url": "https://naoki.io/portfolio/vlfm.html",
+          "status": "作者项目页"
+        }
+      },
+      "sources": [
+        {
+          "kind": "primary",
+          "label": "arXiv 摘要与书目信息",
+          "url": "https://arxiv.org/abs/2312.03275",
+          "locator": "Abstract / submission history",
+          "supports": [
+            "标题、作者、首次公开日期、方法概要"
+          ]
+        },
+        {
+          "kind": "primary",
+          "label": "VLFM 官方代码仓库",
+          "url": "https://github.com/rai-opensource/vlfm",
+          "locator": "README / HM3D evaluation configuration",
+          "supports": [
+            "ICRA 2024、官方代码与测评入口"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "hm3d",
+          "reason": "本次 ObjectNav 测评所用的场景数据。"
+        }
+      ],
+      "status": "基础索引",
+      "checked": "2026-11-30",
+      "gaps": [
+        "原文实验表及详细方法待补充；本地测评另列于复现详情。"
+      ],
+      "sourceNotes": [
+        "论文作者报告与本站实测分开展示。"
+      ],
+      "bibtex": null,
+      "verificationLevel": "metadata",
+      "verification": "已核对 arXiv 摘要、作者信息与官方代码入口；原文实验表及详细方法尚未逐项摘录。",
+      "reproduction": {
+        "paperId": "vlfm",
+        "status": "全量评测已校验",
+        "date": "2026-11-30",
+        "attribution": "PAI DSW／DLC 实测，非论文作者正式结果；不声明复现论文数值",
+        "summary": "已完成 HM3D ObjectNav 官方验证集 2,000 条任务，结果已校验。",
+        "runs": [
+          {
+            "id": "vlfm-hm3d-objectnav-20261130",
+            "benchmark": "HM3D ObjectNav",
+            "scope": "ObjectNav HM3D v1 · val · 20 scenes",
+            "episodeCount": 2000,
+            "status": "已完成 · 校验 PASS",
+            "date": "2026-11-30",
+            "metrics": {
+              "success": 0.5235,
+              "spl": 0.30251235870244764
+            },
+            "limitations": [
+              "采用 VLFM 原生 ObjectNav 评分：到目标视点的导航距离 <0.1 米，并执行 STOP。"
+            ]
+          }
+        ]
       }
     }
   ],
