@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "audit": {
-    "total": 201,
+    "total": 202,
     "fulltext": 189,
-    "metadata": 11,
+    "metadata": 12,
     "unresolved": 1,
     "numericEvidence": 164
   },
@@ -49266,6 +49266,141 @@
       "verificationLevel": "fulltext",
       "reproduction": {
         "status": "未复现"
+      }
+    },
+    {
+      "id": "uni-navid",
+      "title": "Uni-NaVid: A Video-based Vision-Language-Action Model for Unifying Embodied Navigation Tasks",
+      "short": "Uni-NaVid",
+      "aliases": [
+        "UniNaVid"
+      ],
+      "authors": [
+        "Jiazhao Zhang",
+        "Kunyu Wang",
+        "Shaoan Wang",
+        "Minghan Li",
+        "Haoran Liu",
+        "Songlin Wei",
+        "Zhongyuan Wang",
+        "Zhizheng Zhang",
+        "He Wang"
+      ],
+      "institutions": [],
+      "firstPublished": null,
+      "updated": null,
+      "publicationYear": 2025,
+      "year": 2025,
+      "venue": "RSS",
+      "publicationStatus": "RSS 2025",
+      "tags": {
+        "direction": [
+          "导航"
+        ],
+        "task": [
+          "VLN",
+          "ObjectNav"
+        ],
+        "paradigm": [
+          "VLA"
+        ],
+        "system": [],
+        "contribution": [
+          "方法"
+        ],
+        "problem": [
+          "规划",
+          "泛化"
+        ],
+        "environment": [
+          "仿真",
+          "真实世界"
+        ],
+        "training": []
+      },
+      "summary": "基于视频的视觉语言动作模型，用统一模型处理多种具身导航任务。",
+      "method": {
+        "explanation": "根据视频观测和任务指令生成导航动作。",
+        "input": "视频观测、任务指令",
+        "output": "导航动作",
+        "flow": [
+          "读取视频历史与当前观测",
+          "理解任务指令",
+          "生成并执行导航动作"
+        ]
+      },
+      "training": null,
+      "evaluation": [],
+      "limitations": {
+        "author": [],
+        "analysis": []
+      },
+      "resources": {
+        "paper": {
+          "url": "https://arxiv.org/abs/2412.06224",
+          "status": "原论文"
+        },
+        "code": {
+          "url": "https://github.com/jzhzhang/Uni-NaVid",
+          "status": "官方代码"
+        },
+        "project": {
+          "url": "https://pku-epic.github.io/Uni-NaVid/",
+          "status": "作者项目页"
+        }
+      },
+      "sources": [
+        {
+          "kind": "primary",
+          "label": "Uni-NaVid 官方代码仓库",
+          "url": "https://github.com/jzhzhang/Uni-NaVid",
+          "locator": "README / Citation / Benchmark Evaluation",
+          "supports": [
+            "标题、作者、RSS 2025、模型概述与官方资源入口"
+          ]
+        }
+      ],
+      "related": [
+        {
+          "id": "hm3d",
+          "reason": "本次 OVON 测评所用的场景数据。"
+        }
+      ],
+      "status": "基础索引",
+      "checked": "2026-12-01",
+      "gaps": [
+        "原文实验表及详细方法待补充；本地测评另列于复现详情。"
+      ],
+      "sourceNotes": [
+        "论文作者报告与本站实测分开展示。"
+      ],
+      "bibtex": null,
+      "verificationLevel": "metadata",
+      "verification": "已核对官方仓库 README 与引用信息；原文实验表尚未逐项摘录。",
+      "reproduction": {
+        "status": "全量评测已校验",
+        "date": "2026-12-01",
+        "attribution": "PAI DSW／DLC 实测；采用适配评测入口，非论文作者报告结果。",
+        "summary": "已完成 HM3D-OVON val_unseen 3,000 条任务，结果已校验。",
+        "runs": [
+          {
+            "benchmark": "HM3D-OVON",
+            "scope": "val_unseen",
+            "episodeCount": 3000,
+            "metrics": {
+              "success": 0.32166666666666666,
+              "spl": 0.13847508255821736
+            },
+            "limitations": [
+              "保留模型原生策略；采用适配的 OVON 评测入口。",
+              "采用官方目标视点及子类别，导航距离 <0.25 米并执行 STOP；视野90°，允许滑动。"
+            ],
+            "id": "uni-navid-hm3d-ovon-20261201",
+            "status": "已完成 · 校验 PASS",
+            "date": "2026-12-01"
+          }
+        ],
+        "paperId": "uni-navid"
       }
     },
     {

@@ -1,0 +1,25 @@
+{
+  "status": "全量评测已校验",
+  "date": "2026-12-01",
+  "attribution": "PAI DSW／DLC 实测；采用适配评测入口，非论文作者报告结果。",
+  "summary": "已完成 HM3D-OVON val_unseen 3,000 条任务，结果已校验。",
+  "runs": [
+    {
+      "benchmark": "HM3D-OVON",
+      "scope": "val_unseen",
+      "episodeCount": 3000,
+      "metrics": {
+        "success": 0.32166666666666666,
+        "spl": 0.13847508255821736
+      },
+      "limitations": [
+        "保留模型原生策略；采用适配的 OVON 评测入口。",
+        "采用官方目标视点及子类别，导航距离 <0.25 米并执行 STOP；视野90°，允许滑动。"
+      ],
+      "id": "uni-navid-hm3d-ovon-20261201",
+      "status": "已完成 · 校验 PASS",
+      "date": "2026-12-01"
+    }
+  ],
+  "paperId": "uni-navid"
+}
