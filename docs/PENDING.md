@@ -1,6 +1,6 @@
 # 待核实与待完善清单
 
-最近内容核验：2026-11-30。重点详解仅表示核心内容已查阅原始来源；缺口不隐藏。
+最近内容核验：2026-12-01。重点详解仅表示核心内容已查阅原始来源；缺口不隐藏。
 
 - **4D Gaussian Splatting for Real-Time Dynamic Scene Rendering** (4dgs-deformation)：资源许可证与依赖下载尚未逐项验证；本站未运行复现。。状态：重点详解。
 - **Real-time Photorealistic Dynamic Scene Representation and Rendering with 4D Gaussian Splatting** (4dgs-native)：资源许可证与依赖下载尚未逐项验证；本站未运行复现。。状态：重点详解。
@@ -202,4 +202,5 @@
 - **Shape of Motion: 4D Reconstruction from a Single Video** (shape-of-motion)：资源许可证与依赖下载尚未逐项验证；本站未运行复现。。状态：重点详解。
 - **StreamVLN: Streaming Vision-and-Language Navigation via SlowFast Context Modeling** (streamvln)：正文与 Table I 的数值差异未获作者说明。。状态：重点详解。
 - **TypeGo: An OS Runtime for Embodied Agents** (typego)：资源下载内容和许可证尚未逐项运行核验；本站未据此声明已经复现。。状态：重点详解。
+- **Uni-NaVid: A Video-based Vision-Language-Action Model for Unifying Embodied Navigation Tasks** (uni-navid)：原文实验表及详细方法待补充；本地测评另列于复现详情。。状态：基础索引。
 - **VLFM: Vision-Language Frontier Maps for Zero-Shot Semantic Navigation** (vlfm)：原文实验表及详细方法待补充；本地测评另列于复现详情。。状态：基础索引。
