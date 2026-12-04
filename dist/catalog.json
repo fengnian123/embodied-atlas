@@ -13117,7 +13117,30 @@
       "verificationLevel": "fulltext",
       "overview": "MTU3D 将视觉接地与探索放在同一候选决策空间：能确认目标时选择物体 query，否则选择 frontier query。在线 3D 空间记忆融合跨帧实例，联合训练感知和决策，避免接地与寻路彼此割裂。",
       "reproduction": {
-        "status": "未复现"
+        "paperId": "p-195b161ffdb0",
+        "status": "全量评测已校验",
+        "date": "2026-12-04",
+        "attribution": "PAI DSW／DLC 实测；采用适配评测入口，非论文作者报告结果。",
+        "summary": "已完成 HM3D-OVON val_unseen 3,000 条任务。",
+        "runs": [
+          {
+            "id": "mtu3d-hm3d-ovon-20261204",
+            "benchmark": "HM3D-OVON",
+            "scope": "val_unseen",
+            "episodeCount": 3000,
+            "status": "已完成 · 校验 PASS",
+            "date": "2026-12-04",
+            "metrics": {
+              "success": 0.395,
+              "spl": 0.12110225332662972
+            },
+            "limitations": [
+              "采用适配的 OVON 评测入口，保留模型原生42° RGB-D及规划流程。",
+              "采用官方目标视点及子类别，导航距离 <0.25 米；原生最终目标决策在路径跟随完成后映射为终止 STOP，计入500动作预算。",
+              "修复无检测画面的异常处理，沿用原有未分割点聚类流程。"
+            ]
+          }
+        ]
       },
       "citationNote": "根据已核实的arXiv题名、作者与首次公开年份生成预印本引用；正式出版格式请以会议或期刊页面为准。"
     },
